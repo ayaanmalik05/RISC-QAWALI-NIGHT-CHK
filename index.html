@@ -124,10 +124,16 @@ const CFG={
  prices:{outsider:1500,insider:500},
  pay:[["EasyPaisa","0304 5311213","Muhammad Ayaan"],["JazzCash","0304 5311213","Rubab Shoaib"]],
  contact:{name:"Muhammad Ayaan",num:"0304 5311213",wa:"923045311213"},
- firebase:null, // paste your Firebase web config object here to go live (see setup steps)
+ firebase:const firebaseConfig = {
+  apiKey: "AIzaSyAFDXLlXDxc5SJUxCVuSJk0mU9znGtYIIU",
+  authDomain: "riscqawalinight.firebaseapp.com",
+  projectId: "riscqawalinight",
+  storageBucket: "riscqawalinight.firebasestorage.app",
+  messagingSenderId: "154612123583",
+  appId: "1:154612123583:web:b67cf7f581638c004d030a",
+  measurementId: "G-GWKK59YKTD"
+};, // paste your Firebase web config object here to go live (see setup steps)
  mail:"@qawali.app", // Firebase logins are supremeadmin@qawali.app and adminjr@qawali.app
- admins:{supremeadmin:{role:"super",h:"17cdaf89d86ebc159ef9f79be066b4b3654c875ae53ff0d9d2fa2b6179e3cac2"},adminjr:{role:"jr",h:"bf9301c0261a7fec3e07f6582bba2c57667b1de6e1f32abc8b858fe50169b3b6"}} // demo mode only (hashed). DELETE this line before going live with Firebase
-};
 const $=s=>document.querySelector(s),h=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...k.filter(Boolean));return e};
 const rid=n=>{let s='';crypto.getRandomValues(new Uint8Array(n)).forEach(v=>s+='23456789ABCDEFGHJKMNPQRSTUVWXYZ'[v%31]);return s};
 const money=n=>'Rs '+n.toLocaleString('en-PK');
